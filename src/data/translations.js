@@ -216,9 +216,39 @@ const translations = {
           'Cardápio com filtros, gaveta de pedido, montador de ceia e checkout que gera a mensagem do WhatsApp, atrás de uma interface pronta para virar API.',
         tags: ['React 19', 'TypeScript', 'Vite', 'Vitest', 'Lenis', 'WhatsApp'],
         // live: the deployed site (the repository is private, so there is no repo link)
-        live: 'https://panificadora-sevylha-site.vercel.app/',
+        live: 'https://www.sevylha.com.br/',
         detail:
           'Landing page responsiva em pt-BR com selo de aberto/fechado pelos horários reais, pedido salvo no navegador e montador de ceia para 6 ou 10 pessoas. O envio passa por uma interface OrderGateway (WhatsApp hoje, API depois), a lógica de pedido tem testes unitários e a página tem transições entre seções, rolagem suave e fallback para movimento reduzido.'
+      },
+      {
+        name: "Barbearia Brother's Club",
+        cat: 'frontend',
+        badge: 'Site de cliente · Front-end',
+        desc:
+          "Site da Barbearia Brother's Club, com duas unidades em Campina Grande (PB): o cliente agenda o horário, escolhe o corte e monta o pedido de produtos da loja.",
+        problem:
+          'Levar o cliente do celular até o horário marcado, na unidade certa, com cortes e produtos no mesmo lugar.',
+        solution:
+          'Agendamento por unidade no AppBarber ou WhatsApp, cardápio de cortes e loja com carrinho que envia o pedido pronto.',
+        tags: ['React 19', 'TypeScript', 'Vite', 'Vitest', 'Lenis', 'WhatsApp'],
+        live: 'http://barbeariabrothersclub.com.br/',
+        detail:
+          'Site responsivo em pt-BR com antes e depois de arrastar, certificado infantil gerado na tela e cardápio de cortes em /cortes. A loja tem catálogo, carrinho e checkout preparados para um gateway de pagamento; hoje o pedido segue pelo WhatsApp. Há fallback para movimento reduzido.'
+      },
+      {
+        name: 'Cláudio Equipadora',
+        cat: 'frontend',
+        badge: 'Site de cliente · Front-end',
+        desc:
+          'Site da Cláudio Equipadora, de acessórios automotivos, películas, vidros e som, há 30 anos em Campina Grande (PB): o visitante vê os trabalhos e pede orçamento pelo WhatsApp.',
+        problem:
+          'Uma loja conhecida no Instagram, mas sem site: endereço, horário e serviços ficavam espalhados em publicações.',
+        solution:
+          'Trabalhos em vídeo, serviços com mensagem pronta, simulador de película e orçamento que termina no WhatsApp.',
+        tags: ['React 19', 'TypeScript', 'Vite', 'Vitest', 'Lenis', 'WhatsApp'],
+        live: 'https://claudio-equipadora-site.vercel.app/',
+        detail:
+          'Página única em pt-BR com controle deslizante que aplica a película no vidro, recorte da plotter desenhado pela rolagem, avaliações do Google e mapa. Fontes servidas pelo próprio site, Content-Security-Policy restritiva e fallback para movimento reduzido.'
       },
       {
         name: 'Portal do Callado',
@@ -574,6 +604,30 @@ translations.en = {
     },
     {
       ...translations.pt.projects[4],
+      badge: 'Client site · Front-end',
+      desc:
+        "Website for Barbearia Brother's Club, a barbershop with two units in Campina Grande (PB): customers book a time, pick a haircut and put together an order from the shop's products.",
+      problem:
+        'Take customers from their phone to a booked time, at the right unit, with haircuts and products in the same place.',
+      solution:
+        'Booking per unit through AppBarber or WhatsApp, a haircut menu and a store with a cart that sends the order ready.',
+      detail:
+        'Responsive pt-BR site with a drag-to-compare before and after, a kids certificate generated on screen and a haircut menu at /cortes. The store has a catalog, cart and checkout prepared for a payment gateway; for now the order goes through WhatsApp. It has a reduced-motion fallback.'
+    },
+    {
+      ...translations.pt.projects[5],
+      badge: 'Client site · Front-end',
+      desc:
+        'Website for Cláudio Equipadora, a car accessories, window film, glass and sound shop with 30 years in Campina Grande (PB): visitors see the work and ask for a quote on WhatsApp.',
+      problem:
+        'A shop well known on Instagram but with no website: address, hours and services were scattered across posts.',
+      solution:
+        'Video samples of the work, services with a ready message, a window film simulator and a quote that ends on WhatsApp.',
+      detail:
+        'Single pt-BR page with a slider that applies the film to the window, a plotter cut drawn by scrolling, Google reviews and a map. Self-hosted fonts, a strict Content-Security-Policy and a reduced-motion fallback.'
+    },
+    {
+      ...translations.pt.projects[6],
       badge: 'Portal · WordPress',
       desc:
         "News portal for Brasília, Goiás and the surrounding area, online for 22 years according to the site itself. I work on the platform's technical side; managing the posts is outside my scope.",
@@ -586,7 +640,7 @@ translations.en = {
         'WordPress 7.1 with the Newspaper theme (tagDiv) and a child theme, ads in AdRotate and metrics in Google Site Kit. Technical SEO with JSON-LD, Open Graph, canonical URLs and an RSS feed, in a responsive layout. I did not build it: my work is the technical side.'
     },
     {
-      ...translations.pt.projects[5],
+      ...translations.pt.projects[7],
       badge: 'Portal · WordPress',
       desc:
         "News portal for Brasília and Brazil, covering politics, economy, cities, culture and technology. I work on the platform's technical side; managing the posts is outside my scope.",

@@ -3,6 +3,8 @@ import { useRail } from '../hooks/useScrollFx';
 import LibraryCover from './LibraryCover';
 import medrecordCover from '../assets/medrecord-cover.webp';
 import sevylhaCover from '../assets/sevylha-cover.webp';
+import brothersCover from '../assets/brothers-cover.webp';
+import claudioCover from '../assets/claudio-cover.webp';
 import gymcoreCover from '../assets/gymcore-cover.webp';
 import calladoCover from '../assets/callado-cover.webp';
 import infformaCover from '../assets/infforma-cover.webp';
@@ -12,12 +14,14 @@ const COVERS = {
   MedRecord: medrecordCover,
   GymCore: gymcoreCover,
   'Panificadora Sevylha': sevylhaCover,
+  "Barbearia Brother's Club": brothersCover,
+  'Cláudio Equipadora': claudioCover,
   'Portal do Callado': calladoCover,
   Infforma: infformaCover
 };
 
 /** Covers whose subject sits on the left, so the narrow phone crop keeps it. */
-const LEFT_COVERS = new Set(['Panificadora Sevylha', 'Portal do Callado']);
+const LEFT_COVERS = new Set(['Panificadora Sevylha', "Barbearia Brother's Club", 'Cláudio Equipadora', 'Portal do Callado']);
 
 /** The layers each project is built in, taken from the descriptions of the projects themselves (a packet crosses them in the card). */
 const FLOWS = {
@@ -26,7 +30,9 @@ const FLOWS = {
   GymCore: ['Api', 'Application', 'Domain', 'PostgreSQL'],
   'Portal do Callado': ['WordPress', 'Newspaper', 'AdRotate', 'Site Kit'],
   Infforma: ['WordPress', 'Newspaper', 'Site Kit', 'RSS'],
-  'Panificadora Sevylha': ['Cardápio', 'Pedido', 'OrderGateway', 'WhatsApp']
+  'Panificadora Sevylha': ['Cardápio', 'Pedido', 'OrderGateway', 'WhatsApp'],
+  "Barbearia Brother's Club": ['Unidade', 'Cortes', 'Carrinho', 'WhatsApp'],
+  'Cláudio Equipadora': ['Trabalhos', 'Serviços', 'Orçamento', 'WhatsApp']
 };
 
 /** Marks the change of category on the rail: Back-end, Front-end, blogs. */
